@@ -2269,6 +2269,11 @@
   "key": "pose/pose_10460_0",
   "setting": "still q90@720p"
  },
+ "10461": {
+  "hash": "660bc9205bf4030e3309860e5e42fb0e",
+  "key": "pose/pose_10461_0",
+  "setting": "still q90@720p"
+ },
  "10462": {
   "hash": "cee76a4437810a8302ee9b0c67a2e636",
   "key": "pose/pose_10462_0",
@@ -2302,6 +2307,11 @@
  "10468": {
   "hash": "5a7444482c305e951ea4e4fe257f66a0",
   "key": "pose/pose_10468_0",
+  "setting": "still q90@720p"
+ },
+ "10470": {
+  "hash": "d80673e5ea8dc6f87e90aa072d5d98c7",
+  "key": "pose/pose_10470_0",
   "setting": "still q90@720p"
  },
  "10471": {
@@ -2397,6 +2407,11 @@
  "10493": {
   "hash": "76a2d9b12ae8aff05c883f83cc03b78f",
   "key": "pose/pose_10493_0",
+  "setting": "still q90@720p"
+ },
+ "10497": {
+  "hash": "590fc5e60f7f45c6489b1788acea062d",
+  "key": "pose/pose_10497_0",
   "setting": "still q90@720p"
  },
  "60001": {
